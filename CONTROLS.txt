@@ -1,0 +1,29 @@
+GAME CONTROLS
+=============
+
+SIMULATION CONTROL
+------------------
+SPACE       - Pause/Resume simulation
+1           - Set speed to x1
+2           - Set speed to x5
+3           - Set speed to x20
+4           - Set speed to x100
++ / =       - Increase speed by 1
+`           - Decrease speed by 1
+
+NEURAL NETWORK OPTIMIZATION
+----------------------------
+ç           - Increase NN update groups (reduces GPU load)
+´           - Decrease NN update groups (increases GPU load)
+
+SENSOR/COLLISION OPTIMIZATION
+------------------------------
+.           - Increase sensor update groups (reduces CPU load)
+,           - Decrease sensor update groups (increases CPU load)
+
+Note: More groups = lower resource usage but less frequent updates
+
+DISPLAY
+-------
+S           - Toggle stats overlay
+LEFT CLICK  - Select/deselect individual

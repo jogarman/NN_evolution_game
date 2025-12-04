@@ -1,0 +1,39 @@
+{
+    "window": {
+        "width": 1000,
+        "height": 1000,
+        "fps": 30
+    },
+    "simulation": {
+        "population_size": 20,
+        "plant_count": 100,
+        "health_decay": 0.5,
+        "plant_energy": 50.0,
+        "initial_health": 100.0,
+        "water_count": 0,
+        "max_health": 150,
+        "plant_regen_prob": 0.8,
+        "speed_multiplier": 1,
+        "speed_levels": [
+            1,
+            5,
+            20,
+            100
+        ],
+        "immortal_mode": true,
+        "grid_cell_size": 100
+    },
+    "physics": {
+        "v_max": 5.0,
+        "rotation_speed": 5.0,
+        "friction": 0.9
+    },
+    "sensors": {
+        "fov": 90,
+        "range": 50,
+        "ray_count": 3
+    },
+    "brain": {
+        "hidden_layers": []
+    }
+}

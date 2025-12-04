@@ -1,0 +1,2 @@
+NN groups y el otro group. No tienen nombres claros.
+Asegurarse que el otro grupo se activa y desactiva con el otro circulo, no con el mismo. 

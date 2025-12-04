@@ -1,0 +1,11 @@
+{
+    "debug_visualization": {
+        "nn_update_indicator_duration_ms": 100,
+        "sensor_update_indicator_duration_ms": 100
+    },
+    "performance": {
+        "nn_update_groups": 4,
+        "sensor_update_groups": 2,
+        "grid_cell_size": 50
+    }
+}
